@@ -1,6 +1,6 @@
 {
-  "version": "2.6.3",
-  "url": "https://github.com/YousufShaikh52/grain-books-releases/releases/download/v2.6.3/GrainBooks-Setup-2.6.3.exe",
-  "notes": "A dropped internet line no longer leaves a save stuck on loading: the entry is kept on the PC and posts when the line returns. Print on another PC from the Printers page.",
-  "sha256": "edd41520a14a8039bc215fe7db56f7f2e3be7d63c7811d6345aff423789c7ce7"
+  "version": "2.7.0",
+  "url": "https://github.com/YousufShaikh52/grain-books-releases/releases/download/v2.7.0/GrainBooks-Setup-2.7.0.exe",
+  "notes": "Prints say what happened, and one that may still come out is not printed twice. Offline entries of everyone who used the PC are sent, and one that cannot be saved no longer holds back the rest. Blank screens repair themselves. Save log for support.",
+  "sha256": "bb653255e854b8495ef808d911e89503eb134eae90dfa4926b74caed9a490bf2"
 }
