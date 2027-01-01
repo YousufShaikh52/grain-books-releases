@@ -1,6 +1,6 @@
 {
-  "version": "1.3.1",
-  "url": "https://github.com/YousufShaikh52/grain-books-releases/releases/download/agent-v1.3.1/GrainBooksAgent.exe",
-  "sha256": "bcfceed0be92d85f737256524c08041a41c4a5062508d6201493ce0aad01ade7",
-  "notes": "The admin can move a PC's 80mm prints right (or left) from PCs & printers - for a printer that cuts off the first letters."
+  "version": "1.4.0",
+  "url": "https://github.com/YousufShaikh52/grain-books-releases/releases/download/agent-v1.4.0/GrainBooksAgent.exe",
+  "sha256": "5153f94f8e37f817e71982f7c18bc3b5baff4824f4c2afb8d08c3bcd53ce0fff",
+  "notes": "One entry that cannot be saved no longer holds back the rest. Out of paper and stuck printers are named, and a print that may still come out is not printed twice. Save log for support."
 }
